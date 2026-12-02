@@ -13,10 +13,7 @@ header { background: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.06); position:
 .logo-nav { font-size: 1.5rem; font-weight: 800; color: #4bb8f0; text-decoration: none; }
 .btn-top { background: #ffe266; color: #18181b; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.95rem; }
 .hero { padding: 60px 20px; background: #f0f9ff; text-align: center; }
-.portal-box { max-width: 460px; margin: 0 auto 30px; }
-.portal-title { font-size: 2.5rem; font-weight: 800; color: #4bb8f0; margin-bottom: 10px; }
-.portal-frame { border-top: 14px solid #4bb8f0; border-left: 14px solid #4bb8f0; border-right: 14px solid #4bb8f0; padding-bottom: 15px; }
-.portal-note { background: #ffe266; width: 200px; margin: -7px auto 0; padding: 20px 10px; font-weight: 800; font-size: 1.2rem; box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+.hero-logo { max-width: 420px; width: 100%; height: auto; margin: 0 auto 25px; display: block; border-radius: 8px; }
 .hero p { max-width: 620px; margin: 0 auto 30px; font-size: 1.15rem; color: #52525b; }
 .btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
 .btn-blue { background: #4bb8f0; color: #ffffff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; }
@@ -25,15 +22,16 @@ header { background: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.06); position:
 .section-gray { background: #f8fafc; }
 h2 { text-align: center; font-size: 2rem; margin-bottom: 40px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
 .card { background: #f8fafc; padding: 30px; border-radius: 12px; border-top: 5px solid #4bb8f0; }
 .card-yellow { border-top-color: #ffe266; }
 .card h3 { font-size: 1.35rem; margin-bottom: 12px; }
 .card ul { list-style: none; color: #52525b; }
 .card li { margin-bottom: 8px; }
 .photo-box { background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
-.photo-area { height: 220px; background: #e2e8f0; overflow: hidden; }
+.photo-area { height: 240px; background: #e2e8f0; overflow: hidden; }
 .photo-area img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.photo-text { padding: 18px; }
+.photo-text { padding: 16px; }
 .contact-box { background: #18181b; color: #ffffff; border-radius: 16px; padding: 40px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; }
 .contact-box h2 { text-align: left; color: #4bb8f0; margin-bottom: 15px; }
 .contact-box a { color: #ffe266; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
@@ -58,12 +56,7 @@ footer { background: #111113; color: #a1a1aa; text-align: center; padding: 30px 
 
 <section class="hero">
 <div class="container">
-<div id="logo-backup" class="portal-box">
-<div class="portal-title">DIAMAT services</div>
-<div class="portal-frame">
-<div class="portal-note">Ideal<br>Solutions<br>Company</div>
-</div>
-</div>
+<img src="logo.png.jpg" alt="DIAMAT services" class="hero-logo">
 <p>Spoľahlivý partner pre vaše projekty. Zabezpečujeme profesionálne <strong>montážne, stavebné a upratovacie práce</strong> pre domácnosti aj firmy – precízne, načas a bez starostí.</p>
 <div class="btns">
 <a href="#kontakt" class="btn-blue">Požiadať o cenovú ponuku</a>
@@ -110,13 +103,17 @@ footer { background: #111113; color: #a1a1aa; text-align: center; padding: 30px 
 <section id="realizacie" class="section section-gray">
 <div class="container">
 <h2>Naše realizácie</h2>
-<div class="grid">
+<div class="grid-4">
 <div class="photo-box">
-<div class="photo-area"><img src="https://unsplash.com" alt="Montážne práce"></div>
+<div class="photo-area"><img src="IMG_0016.jpeg" onerror="this.onerror=null; this.src='IMG_0016.jpg';" alt="Montážne práce 1"></div>
 <div class="photo-text"><h4>Montážne práce</h4><p>Presná montáž vybavenia a konštrukcií.</p></div>
 </div>
 <div class="photo-box">
-<div class="photo-area"><img src="https://unsplash.com" alt="Stavebné práce"></div>
+<div class="photo-area"><img src="IMG_0017.jpeg" onerror="this.onerror=null; this.src='IMG_0017.jpg';" alt="Montážne práce 2"></div>
+<div class="photo-text"><h4>Montážne práce</h4><p>Odborná inštalácia interiérových prvkov.</p></div>
+</div>
+<div class="photo-box">
+<div class="photo-area"><img src="IMG_0015.jpeg" onerror="this.onerror=null; this.src='IMG_0015.jpg';" alt="Stavebné práce"></div>
 <div class="photo-text"><h4>Stavebné práce</h4><p>Rekonštrukcie a dokončovacie práce.</p></div>
 </div>
 <div class="photo-box">
