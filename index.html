@@ -4,394 +4,157 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DIAMAT services – Montážne, stavebné a upratovacie práce</title>
-<link rel="preconnect" href="https://googleapis.com">
-<link rel="preconnect" href="https://gstatic.com" crossorigin>
-<link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root {
---brand-blue: #4bb8f0;
---brand-blue-dark: #2a9fd8;
---brand-yellow: #ffe266;
---brand-yellow-hover: #ffd633;
---text-dark: #18181b;
---text-muted: #52525b;
---bg-light: #f8fafc;
---white: #ffffff;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #18181b; line-height: 1.6; background: #ffffff; }
+header { background: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 100; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.nav { display: flex; justify-content: space-between; align-items: center; height: 75px; }
+.logo-nav { font-size: 1.5rem; font-weight: 800; color: #4bb8f0; text-decoration: none; }
+.btn-top { background: #ffe266; color: #18181b; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+.hero { padding: 60px 20px; background: #f0f9ff; text-align: center; }
+.hero-logo { max-width: 420px; width: 100%; margin: 0 auto 25px; display: block; }
+.portal-box { max-width: 460px; margin: 0 auto 30px; }
+.portal-title { font-size: 2.5rem; font-weight: 800; color: #4bb8f0; margin-bottom: 10px; }
+.portal-frame { border-top: 14px solid #4bb8f0; border-left: 14px solid #4bb8f0; border-right: 14px solid #4bb8f0; padding-bottom: 15px; }
+.portal-note { background: #ffe266; width: 200px; margin: -7px auto 0; padding: 20px 10px; font-weight: 800; font-size: 1.2rem; box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+.hero p { max-width: 620px; margin: 0 auto 30px; font-size: 1.15rem; color: #52525b; }
+.btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+.btn-blue { background: #4bb8f0; color: #ffffff; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+.btn-yellow { background: #ffe266; color: #18181b; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+.section { padding: 70px 20px; }
+.section-gray { background: #f8fafc; }
+h2 { text-align: center; font-size: 2rem; margin-bottom: 40px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.card { background: #f8fafc; padding: 30px; border-radius: 12px; border-top: 5px solid #4bb8f0; }
+.card-yellow { border-top-color: #ffe266; }
+.card h3 { font-size: 1.35rem; margin-bottom: 12px; }
+.card ul { list-style: none; color: #52525b; }
+.card li { margin-bottom: 8px; }
+.photo-box { background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+.photo-area { height: 220px; background: #e2e8f0; display: flex; align-items: center; justify-content: center; color: #64748b; text-align: center; padding: 15px; }
+.photo-area img { width: 100%; height: 100%; object-fit: cover; }
+.photo-text { padding: 18px; }
+.contact-box { background: #18181b; color: #ffffff; border-radius: 16px; padding: 40px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; }
+.contact-box h2 { text-align: left; color: #4bb8f0; margin-bottom: 15px; }
+.contact-box a { color: #ffe266; font-size: 1.2rem; font-weight: 700; text-decoration: none; }
+form { display: flex; flex-direction: column; gap: 12px; }
+input, select, textarea { padding: 12px; border-radius: 6px; border: none; font-size: 1rem; font-family: inherit; }
+button { background: #ffe266; color: #18181b; padding: 14px; border: none; border-radius: 6px; font-weight: 700; font-size: 1rem; cursor: pointer; }
+footer { background: #111113; color: #a1a1aa; text-align: center; padding: 20px; font-size: 0.9rem; }
+</style>
+</head>
+<body>
 
-* {
-margin: 0;
-padding: 0;
-box-sizing: border-box;
-}
+<header>
+<div class="container nav">
+<a href="#" class="logo-nav">DIAMAT services</a>
+<a href="#kontakt" class="btn-top">Nezáväzný dopyt</a>
+</div>
+</header>
 
-html {
-scroll-behavior: smooth;
-}
+<section class="hero">
+<div class="container">
+<img src="logo.png" alt="DIAMAT services" class="hero-logo" onerror="this.style.display='none'; document.getElementById('logo-backup').style.display='block';">
+<div id="logo-backup" class="portal-box" style="display:none;">
+<div class="portal-title">DIAMAT services</div>
+<div class="portal-frame">
+<div class="portal-note">Ideal<br>Solutions<br>Company</div>
+</div>
+</div>
+<p>Spoľahlivý partner pre vaše projekty. Zabezpečujeme profesionálne <strong>montážne, stavebné a upratovacie práce</strong> pre domácnosti aj firmy – precízne, načas a bez starostí.</p>
+<div class="btns">
+<a href="#kontakt" class="btn-blue">Požiadať o cenovú ponuku</a>
+<a href="#sluzby" class="btn-yellow">Naše služby</a>
+</div>
+</div>
+</section>
 
-body {
-font-family: 'Inter', sans-serif;
-color: var(--text-dark);
-line-height: 1.6;
-background-color: var(--white);
-}
+<section id="sluzby" class="section">
+<div class="container">
+<h2>Čo pre vás zabezpečíme</h2>
+<div class="grid">
+<div class="card">
+<h3>🔧 Montážne práce</h3>
+<ul>
+<li>✓ Montáž nábytku, kuchýň a interiérov</li>
+<li>✓ Osádzanie dverí, zárubní a podláh</li>
+<li>✓ Montáž konštrukcií a regálov</li>
+<li>✓ Drobné remeselné a inštalačné práce</li>
+</ul>
+</div>
+<div class="card card-yellow">
+<h3>🏗️ Stavebné práce</h3>
+<ul>
+<li>✓ Rekonštrukcie bytov, domov a kancelárií</li>
+<li>✓ Murárske, obkladačské a maliarske práce</li>
+<li>✓ Sadrokartónové stropy a priečky</li>
+<li>✓ Búracie práce a príprava staveniska</li>
+</ul>
+</div>
+<div class="card">
+<h3>✨ Upratovacie práce</h3>
+<ul>
+<li>✓ Upratovanie po stavbe a rekonštrukcii</li>
+<li>✓ Pravidelné aj jednorazové upratovanie firiem</li>
+<li>✓ Hĺbkové čistenie domácností</li>
+<li>✓ Umývanie okien a odvoz odpadu</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-header {
-background: var(--white);
-box-shadow: 0 2px 15px rgba(0,0,0,0.05);
-position: sticky;
-top: 0;
-z-index: 1000;
-}
+<section id="realizacie" class="section section-gray">
+<div class="container">
+<h2>Naše realizácie</h2>
+<div class="grid">
+<div class="photo-box">
+<div class="photo-area"><img src="foto1.jpg" alt="Montáže" onerror="this.parentElement.innerHTML='Sem sa zobrazí fotka<br>(nahraj ako foto1.jpg)'"></div>
+<div class="photo-text"><h4>Montážne práce</h4><p>Presná montáž vybavenia a konštrukcií.</p></div>
+</div>
+<div class="photo-box">
+<div class="photo-area"><img src="foto2.jpg" alt="Stavby" onerror="this.parentElement.innerHTML='Sem sa zobrazí fotka<br>(nahraj ako foto2.jpg)'"></div>
+<div class="photo-text"><h4>Stavebné práce</h4><p>Rekonštrukcie a dokončovacie práce.</p></div>
+</div>
+<div class="photo-box">
+<div class="photo-area"><img src="foto3.jpg" alt="Upratovanie" onerror="this.parentElement.innerHTML='Sem sa zobrazí fotka<br>(nahraj ako foto3.jpg)'"></div>
+<div class="photo-text"><h4>Upratovacie práce</h4><p>Kompletné vyčistenie priestorov.</p></div>
+</div>
+</div>
+</div>
+</section>
 
-.container {
-max-width: 1140px;
-margin: 0 auto;
-padding: 0 20px;
-}
+<section id="kontakt" class="section">
+<div class="container">
+<div class="contact-box">
+<div>
+<h2>Kontaktujte nás</h2>
+<p style="margin-bottom:20px; color:#d4d4d8;">Ozvite sa nám e-mailom alebo vyplňte formulár pre nezáväznú cenovú ponuku.</p>
+<p style="font-size:0.9rem; color:#a1a1aa;">E-MAIL:</p>
+<p style="margin-bottom:20px;"><a href="mailto:servicesdiamat@gmail.com">servicesdiamat@gmail.com</a></p>
+<p style="font-size:0.9rem; color:#a1a1aa;">PÔSOBNOSŤ:</p>
+<p>Celé Slovensko / Podľa dohody</p>
+</div>
+<form action="mailto:servicesdiamat@gmail.com" method="post" enctype="text/plain">
+<input type="text" name="meno" placeholder="Vaše meno alebo firma" required>
+<input type="email" name="email" placeholder="Váš e-mail" required>
+<input type="tel" name="telefon" placeholder="Telefónne číslo">
+<select name="sluzba">
+<option value="Montážne práce">Montážne práce</option>
+<option value="Stavebné práce">Stavebné práce</option>
+<option value="Upratovacie práce">Upratovacie práce</option>
+</select>
+<textarea name="sprava" rows="3" placeholder="Popíšte vašu požiadavku..."></textarea>
+<button type="submit">Odoslať dopyt</button>
+</form>
+</div>
+</div>
+</section>
 
-.nav-wrapper {
-display: flex;
-justify-content: space-between;
-align-items: center;
-height: 80px;
-}
+<footer>
+<p>&copy; 2026 DIAMAT services – Ideal Solutions Company</p>
+</footer>
 
-.logo-text {
-font-size: 1.6rem;
-font-weight: 800;
-color: var(--brand-blue);
-text-decoration: none;
-letter-spacing: -0.5px;
-text-transform: uppercase;
-}
-
-.logo-text span {
-text-transform: lowercase;
-font-weight: 700;
-}
-
-nav ul {
-display: flex;
-list-style: none;
-gap: 28px;
-align-items: center;
-}
-
-nav a {
-text-decoration: none;
-color: var(--text-dark);
-font-weight: 500;
-transition: color 0.2s;
-}
-
-nav a:hover {
-color: var(--brand-blue);
-}
-
-.btn-nav {
-background-color: var(--brand-yellow);
-color: var(--text-dark);
-padding: 10px 20px;
-border-radius: 6px;
-font-weight: 600;
-}
-
-.hero {
-padding: 70px 0 85px;
-background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
-text-align: center;
-}
-
-.hero-logo-img {
-max-width: 460px;
-width: 100%;
-height: auto;
-margin: 0 auto 25px;
-display: block;
-}
-
-.brand-portal {
-max-width: 520px;
-margin: 0 auto 30px;
-}
-
-.brand-portal-title {
-font-size: clamp(2.2rem, 5vw, 3.4rem);
-font-weight: 800;
-color: var(--brand-blue);
-line-height: 1.1;
-margin-bottom: 12px;
-letter-spacing: -0.5px;
-}
-
-.portal-frame {
-border-top: 16px solid var(--brand-blue);
-border-left: 16px solid var(--brand-blue);
-border-right: 16px solid var(--brand-blue);
-border-radius: 8px 8px 0 0;
-padding: 0 20px 20px;
-}
-
-.sticky-note {
-background-color: var(--brand-yellow);
-color: var(--text-dark);
-width: 220px;
-margin: -8px auto 0;
-padding: 25px 15px;
-font-weight: 700;
-font-size: 1.25rem;
-line-height: 1.3;
-box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-}
-
-.hero p {
-max-width: 650px;
-margin: 0 auto 35px;
-font-size: 1.15rem;
-color: var(--text-muted);
-}
-
-.hero-buttons {
-display: flex;
-gap: 15px;
-justify-content: center;
-flex-wrap: wrap;
-}
-
-.btn-primary {
-background-color: var(--brand-blue);
-color: var(--white);
-padding: 15px 32px;
-border-radius: 8px;
-text-decoration: none;
-font-weight: 600;
-font-size: 1.05rem;
-}
-
-.btn-secondary {
-background-color: var(--brand-yellow);
-color: var(--text-dark);
-padding: 15px 32px;
-border-radius: 8px;
-text-decoration: none;
-font-weight: 600;
-font-size: 1.05rem;
-}
-
-.services {
-padding: 80px 0;
-background-color: var(--white);
-}
-
-.section-header {
-text-align: center;
-margin-bottom: 50px;
-}
-
-.section-header h2 {
-font-size: 2.2rem;
-font-weight: 800;
-margin-bottom: 12px;
-}
-
-.section-header p {
-color: var(--text-muted);
-max-width: 600px;
-margin: 0 auto;
-}
-
-.services-grid {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-gap: 30px;
-}
-
-.service-card {
-background: var(--bg-light);
-border-radius: 12px;
-padding: 35px 30px;
-border-top: 5px solid var(--brand-blue);
-}
-
-.service-card:nth-child(2) {
-border-top-color: var(--brand-yellow);
-}
-
-.service-icon {
-font-size: 2.5rem;
-margin-bottom: 20px;
-display: inline-block;
-}
-
-.service-card h3 {
-font-size: 1.4rem;
-margin-bottom: 15px;
-}
-
-.service-card ul {
-list-style: none;
-color: var(--text-muted);
-}
-
-.service-card li {
-margin-bottom: 8px;
-padding-left: 20px;
-position: relative;
-}
-
-.service-card li::before {
-content: "✓";
-color: var(--brand-blue);
-font-weight: bold;
-position: absolute;
-left: 0;
-}
-
-.gallery {
-padding: 80px 0;
-background-color: var(--bg-light);
-}
-
-.gallery-grid {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-gap: 25px;
-}
-
-.gallery-item {
-background: var(--white);
-border-radius: 12px;
-overflow: hidden;
-box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-}
-
-.gallery-img-wrapper {
-width: 100%;
-height: 230px;
-background-color: #e2e8f0;
-display: flex;
-align-items: center;
-justify-content: center;
-color: #64748b;
-font-weight: 500;
-text-align: center;
-padding: 20px;
-overflow: hidden;
-}
-
-.gallery-img-wrapper img {
-width: 100%;
-height: 100%;
-object-fit: cover;
-display: block;
-}
-
-.gallery-caption {
-padding: 18px 20px;
-}
-
-.gallery-caption h4 {
-font-size: 1.1rem;
-margin-bottom: 4px;
-}
-
-.gallery-caption p {
-font-size: 0.9rem;
-color: var(--text-muted);
-}
-
-.features {
-padding: 70px 0;
-background-color: var(--white);
-}
-
-.features-grid {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-gap: 25px;
-text-align: center;
-}
-
-.feature-item {
-background: var(--bg-light);
-padding: 25px;
-border-radius: 10px;
-}
-
-.feature-item h4 {
-font-size: 1.15rem;
-margin-bottom: 8px;
-}
-
-.feature-item p {
-font-size: 0.95rem;
-color: var(--text-muted);
-}
-
-.contact {
-padding: 80px 0;
-background-color: var(--bg-light);
-}
-
-.contact-wrapper {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-gap: 40px;
-background: var(--text-dark);
-color: var(--white);
-border-radius: 16px;
-padding: 50px 40px;
-}
-
-.contact-info h2 {
-font-size: 2rem;
-margin-bottom: 15px;
-color: var(--brand-blue);
-}
-
-.contact-info p {
-color: #d4d4d8;
-margin-bottom: 30px;
-}
-
-.contact-detail {
-margin-bottom: 20px;
-font-size: 1.1rem;
-}
-
-.contact-detail strong {
-display: block;
-color: var(--brand-yellow);
-font-size: 0.9rem;
-text-transform: uppercase;
-letter-spacing: 0.5px;
-}
-
-.contact-detail a {
-color: var(--white);
-text-decoration: none;
-}
-
-.contact-form {
-display: flex;
-flex-direction: column;
-gap: 15px;
-}
-
-.contact-form input,
-.contact-form select,
-.contact-form textarea {
-width: 100%;
-padding: 14px;
-border-radius: 8px;
-border: none;
-font-family: inherit;
-font-size: 1rem;
-}
-
-.contact-form button {
-background-color: var(--brand-yellow);
-color: var(--text-dark);
-border: none;
-padding: 15px;
+</body>
+</html>
