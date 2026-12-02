@@ -31,8 +31,8 @@ h2 { text-align: center; font-size: 2rem; margin-bottom: 40px; }
 .card ul { list-style: none; color: #52525b; }
 .card li { margin-bottom: 8px; }
 .photo-box { background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
-.photo-area { height: 220px; background: #e2e8f0; display: flex; align-items: center; justify-content: center; color: #64748b; text-align: center; padding: 15px; }
-.photo-area img { width: 100%; height: 100%; object-fit: cover; }
+.photo-area { height: 220px; background: #e2e8f0; overflow: hidden; }
+.photo-area img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .photo-text { padding: 18px; }
 .contact-box { background: #18181b; color: #ffffff; border-radius: 16px; padding: 40px 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; }
 .contact-box h2 { text-align: left; color: #4bb8f0; margin-bottom: 15px; }
@@ -112,15 +112,15 @@ footer { background: #111113; color: #a1a1aa; text-align: center; padding: 30px 
 <h2>Naše realizácie</h2>
 <div class="grid">
 <div class="photo-box">
-<div class="photo-area"><img src="foto1.jpg" alt="Montáže" onerror="this.parentElement.innerHTML='Sem sa zobrazí fotka<br>(nahraj ako foto1.jpg)'"></div>
+<div class="photo-area"><img src="https://unsplash.com" alt="Montážne práce"></div>
 <div class="photo-text"><h4>Montážne práce</h4><p>Presná montáž vybavenia a konštrukcií.</p></div>
 </div>
 <div class="photo-box">
-<div class="photo-area"><img src="foto2.jpg" alt="Stavby" onerror="this.parentElement.innerHTML='Sem sa zobrazí fotka<br>(nahraj ako foto2.jpg)'"></div>
+<div class="photo-area"><img src="https://unsplash.com" alt="Stavebné práce"></div>
 <div class="photo-text"><h4>Stavebné práce</h4><p>Rekonštrukcie a dokončovacie práce.</p></div>
 </div>
 <div class="photo-box">
-<div class="photo-area"><img src="foto3.jpg" alt="Upratovanie" onerror="this.parentElement.innerHTML='Sem sa zobrazí fotka<br>(nahraj ako foto3.jpg)'"></div>
+<div class="photo-area"><img src="https://unsplash.com" alt="Upratovacie práce"></div>
 <div class="photo-text"><h4>Upratovacie práce</h4><p>Kompletné vyčistenie priestorov.</p></div>
 </div>
 </div>
